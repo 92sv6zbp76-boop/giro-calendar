@@ -1,0 +1,102 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OpenAI//Giro dItalia 2026//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-05-19-Stage10(ITT):Viareggio→Massa@openai
+DTSTAMP:20260517T090019Z
+DTSTART;TZID=America/New_York:20260519T064500
+DTEND;TZID=America/New_York:20260519T111500
+SUMMARY:Giro d'Italia 2026 - Stage 10 (ITT): Viareggio → Massa
+DESCRIPTION:Estimated live race window (Times are approximate EDT conversions for U.S. Eastern viewers.)
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-05-20-Stage11:Porcari(PaperDistrict)→Chiavari@openai
+DTSTAMP:20260517T090019Z
+DTSTART;TZID=America/New_York:20260520T064500
+DTEND;TZID=America/New_York:20260520T111500
+SUMMARY:Giro d'Italia 2026 - Stage 11: Porcari (Paper District) → Chiavari
+DESCRIPTION:Estimated live race window (Times are approximate EDT conversions for U.S. Eastern viewers.)
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-05-21-Stage12:Imperia→NoviLigure@openai
+DTSTAMP:20260517T090019Z
+DTSTART;TZID=America/New_York:20260521T064500
+DTEND;TZID=America/New_York:20260521T111500
+SUMMARY:Giro d'Italia 2026 - Stage 12: Imperia → Novi Ligure
+DESCRIPTION:Estimated live race window (Times are approximate EDT conversions for U.S. Eastern viewers.)
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-05-22-Stage13:Alessandria→Verbania@openai
+DTSTAMP:20260517T090019Z
+DTSTART;TZID=America/New_York:20260522T064500
+DTEND;TZID=America/New_York:20260522T111500
+SUMMARY:Giro d'Italia 2026 - Stage 13: Alessandria → Verbania
+DESCRIPTION:Estimated live race window (Times are approximate EDT conversions for U.S. Eastern viewers.)
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-05-23-Stage14:Aosta→Pila(Gressan)@openai
+DTSTAMP:20260517T090019Z
+DTSTART;TZID=America/New_York:20260523T064500
+DTEND;TZID=America/New_York:20260523T111500
+SUMMARY:Giro d'Italia 2026 - Stage 14: Aosta → Pila (Gressan)
+DESCRIPTION:Estimated live race window (Times are approximate EDT conversions for U.S. Eastern viewers.)
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-05-24-Stage15:Voghera→Milano@openai
+DTSTAMP:20260517T090019Z
+DTSTART;TZID=America/New_York:20260524T064500
+DTEND;TZID=America/New_York:20260524T111500
+SUMMARY:Giro d'Italia 2026 - Stage 15: Voghera → Milano
+DESCRIPTION:Estimated live race window (Times are approximate EDT conversions for U.S. Eastern viewers.)
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-05-26-Stage16:Bellinzona→Carì@openai
+DTSTAMP:20260517T090019Z
+DTSTART;TZID=America/New_York:20260526T064500
+DTEND;TZID=America/New_York:20260526T111500
+SUMMARY:Giro d'Italia 2026 - Stage 16: Bellinzona → Carì
+DESCRIPTION:Estimated live race window (Times are approximate EDT conversions for U.S. Eastern viewers.)
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-05-27-Stage17:Cassanod'Adda→Andalo@openai
+DTSTAMP:20260517T090019Z
+DTSTART;TZID=America/New_York:20260527T064500
+DTEND;TZID=America/New_York:20260527T111500
+SUMMARY:Giro d'Italia 2026 - Stage 17: Cassano d'Adda → Andalo
+DESCRIPTION:Estimated live race window (Times are approximate EDT conversions for U.S. Eastern viewers.)
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-05-28-Stage18:FaidellaPaganella→PievediSoligo@openai
+DTSTAMP:20260517T090019Z
+DTSTART;TZID=America/New_York:20260528T064500
+DTEND;TZID=America/New_York:20260528T111500
+SUMMARY:Giro d'Italia 2026 - Stage 18: Fai della Paganella → Pieve di Soligo
+DESCRIPTION:Estimated live race window (Times are approximate EDT conversions for U.S. Eastern viewers.)
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-05-29-Stage19:Feltre→Alleghe(PianidiPezzè)@openai
+DTSTAMP:20260517T090019Z
+DTSTART;TZID=America/New_York:20260529T064500
+DTEND;TZID=America/New_York:20260529T111500
+SUMMARY:Giro d'Italia 2026 - Stage 19: Feltre → Alleghe (Piani di Pezzè)
+DESCRIPTION:Estimated live race window (Times are approximate EDT conversions for U.S. Eastern viewers.)
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-05-30-Stage20:GemonadelFriuli1976-2026→Piancavallo@openai
+DTSTAMP:20260517T090019Z
+DTSTART;TZID=America/New_York:20260530T064500
+DTEND;TZID=America/New_York:20260530T111500
+SUMMARY:Giro d'Italia 2026 - Stage 20: Gemona del Friuli 1976-2026 → Piancavallo
+DESCRIPTION:Estimated live race window (Times are approximate EDT conversions for U.S. Eastern viewers.)
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-05-31-Stage21:Roma→Roma@openai
+DTSTAMP:20260517T090019Z
+DTSTART;TZID=America/New_York:20260531T064500
+DTEND;TZID=America/New_York:20260531T111500
+SUMMARY:Giro d'Italia 2026 - Stage 21: Roma → Roma
+DESCRIPTION:Estimated live race window (Times are approximate EDT conversions for U.S. Eastern viewers.)
+END:VEVENT
+END:VCALENDAR
